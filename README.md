@@ -17,4 +17,6 @@ That is a 14% reduction in rates compared to what is expected! Having 3 bees is 
     <em>Despite a single bee giving 5.1 bottles per hour, 3 bees will only give you 13.1 instead of the expected 15.3</em>
 </p>
 
+This mod fixes that, and your honey farm should get about a 14% increase in rates as it should have been if that bug never existed.
+
 For more information, you can watch this video : https://www.youtube.com/watch?v=bnL0yGZEDO0&t=1637s

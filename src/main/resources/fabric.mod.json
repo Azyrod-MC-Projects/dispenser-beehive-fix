@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "dispenser_beehive_fix",
+  "version": "${version}",
+  "name": "Dispenser Beehive Fix",
+  "description": "Fixes dispensers resetting bees' hive timers when harvesting honey bottles or honeycombs.",
+  "authors": [
+    "Azyrod"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/project/dispenser-beehive-fix",
+    "issues": "https://github.com/Azyrod-MC-Projects/dispenser-beehive-fix/issues",
+    "sources": "https://github.com/Azyrod-MC-Projects/dispenser-beehive-fix"
+  },
+  "license": "Apache-2.0",
+  "icon": "assets/dispenser_beehive_fix/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "azyrod.dispenser_beehive_fix.DispenserBeehiveFix"
+    ]
+  },
+  "mixins": [
+    "dispenser_beehive_fix.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "azyrod.dispenser_beehive_fix.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "FillBottleDispenseBehaviorMixin",
+    "ShearDispenseBehaviorMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

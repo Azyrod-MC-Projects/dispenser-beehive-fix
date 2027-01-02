@@ -7,8 +7,9 @@
   "authors": [
     "Azyrod"
   ],
+  "contributors": [],
   "contact": {
-    "homepage": "https://modrinth.com/project/dispenser-beehive-fix",
+    "homepage": "https://modrinth.com/mod/dispenser-beehive-fix",
     "issues": "https://github.com/Azyrod-MC-Projects/dispenser-beehive-fix/issues",
     "sources": "https://github.com/Azyrod-MC-Projects/dispenser-beehive-fix"
   },
@@ -17,7 +18,7 @@
   "environment": "*",
   "entrypoints": {
     "main": [
-      "azyrod.dispenser_beehive_fix.DispenserBeehiveFix"
+      "net.azyrod.dispenser_beehive_fix.DispenserBeehiveFix"
     ]
   },
   "mixins": [

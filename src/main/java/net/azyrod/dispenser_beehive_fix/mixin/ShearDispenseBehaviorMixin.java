@@ -1,7 +1,7 @@
-package azyrod.dispenser_beehive_fix.mixin;
+package net.azyrod.dispenser_beehive_fix.mixin;
 
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.dispenser.FillBottleDispenseBehavior;
+import net.minecraft.core.dispenser.ShearDispenseBehavior;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.BeehiveBlock;
@@ -11,10 +11,10 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
-@Mixin(FillBottleDispenseBehavior.class)
-public class FillBottleDispenseBehaviorMixin {
+@Mixin(ShearDispenseBehavior.class)
+public class ShearDispenseBehaviorMixin {
     @Redirect(
-            method = "execute",
+            method = "tryShearBeehive",
             at = @At(
                     value = "INVOKE",
                     target = "Lnet/minecraft/world/level/block/BeehiveBlock;releaseBeesAndResetHoneyLevel("
@@ -26,7 +26,7 @@ public class FillBottleDispenseBehaviorMixin {
                             + ")V"
             )
     )
-    private static void dispenserBottleHarvest$onlyResetHoneyLevel(
+    private static void dispenserShearHarvest$onlyResetHoneyLevel(
             BeehiveBlock beehiveBlock,
             Level level,
             BlockState blockState,

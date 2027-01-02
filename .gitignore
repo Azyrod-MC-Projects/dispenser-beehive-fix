@@ -1,25 +1,30 @@
-.gradle
+# Gradle
+.gradle/
+build/
 **/build/
 !**/src/**/build/
-
-.idea/
-
-# Ignore Gradle GUI config
 gradle-app.setting
-
-# Avoid ignoring Gradle wrapper jar file (.jar files are usually ignored)
+.gradletasknamecache
 !gradle-wrapper.jar
-
-# Avoid ignore Gradle wrapper properties
 !gradle-wrapper.properties
 
-# Cache of project
-.gradletasknamecache
-
-# Eclipse Gradle plugin generated files
-# Eclipse Core
-.project
-# JDT-specific (Eclipse Java Development Tools)
-.classpath
-
+# Fabric / run directories
 run/
+runs/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.idea_modules/
+
+# OS / crash / logs
+.DS_Store
+Thumbs.db
+desktop.ini
+hs_err_pid*
+replay_*.log
+*.hprof
+*.jfr

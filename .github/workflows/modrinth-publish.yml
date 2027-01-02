@@ -20,13 +20,10 @@ jobs:
 
       - name: Build
         # run: ./gradlew -Pmod_version=${{ github.event.release.tag_name }} clean build
-        run: |
-          chmod +x ./gradlew
-          ./gradlew clean build
+        run: chmod +x ./gradlew && ./gradlew clean build
 
-      - uses: Kir-Antipov/mc-publish@v3.3
+      - uses: Kir-Antipov/mc-publish@v3.3.2
         with:
           modrinth-id: XeiFvZk2
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
-
           github-token: ${{ secrets.GITHUB_TOKEN }}

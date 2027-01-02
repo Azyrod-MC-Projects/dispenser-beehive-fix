@@ -1,4 +1,4 @@
-package azyrod.dispenser_beehive_fix;
+package net.azyrod.dispenser_beehive_fix;
 
 import net.fabricmc.api.ModInitializer;
 
